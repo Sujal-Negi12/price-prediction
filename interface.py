@@ -8,7 +8,7 @@ import joblib
 import streamlit as st
 import matplotlib.pyplot as plt
 
-df = pd.read_csv(r'C:\Users\HP\Desktop\sujal singh negi\Dynamic_Dataset.csv')
+df = pd.read_csv("Dynamic_Dataset.csv")
 print("Dataset Loaded:", df.shape)
 if 'Unnamed: 0' in df.columns:
     df = df.drop('Unnamed: 0', axis=1)
